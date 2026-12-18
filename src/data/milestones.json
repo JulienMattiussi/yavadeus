@@ -17,6 +17,15 @@
     "publishedAt": "2026-06-12T22:05:45.000Z",
     "unwipAt": null
   },
+  "allinmorse": {
+    "state": {
+      "published": true,
+      "wip": false
+    },
+    "addedAt": "2026-12-18T20:27:56.390Z",
+    "publishedAt": "2026-12-18T20:27:56.390Z",
+    "unwipAt": null
+  },
   "anagramist": {
     "state": {
       "published": true,
@@ -330,6 +339,15 @@
     },
     "addedAt": "2026-06-12T22:05:45.000Z",
     "publishedAt": "2026-06-12T22:05:45.000Z",
+    "unwipAt": null
+  },
+  "pokelist": {
+    "state": {
+      "published": true,
+      "wip": false
+    },
+    "addedAt": "2026-12-18T20:27:56.390Z",
+    "publishedAt": "2026-12-18T20:27:56.390Z",
     "unwipAt": null
   },
   "pom-poche": {

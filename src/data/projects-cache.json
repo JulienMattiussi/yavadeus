@@ -1,6 +1,152 @@
 {
-  "fetchedAt": "2026-11-13T09:41:08.062Z",
+  "fetchedAt": "2026-12-18T20:27:16.546Z",
   "repos": {
+    "allinmorse": {
+      "description": "Click any text on a web page to hear it in Morse code. browser extension and bookmarklet.",
+      "subtitle": {
+        "fr": "Cliquez sur n'importe quel texte d'une page Web pour l'entendre en code Morse. extension de navigateur et bookmarklet.",
+        "en": "Click any text on a web page to hear it in Morse code. browser extension and bookmarklet."
+      },
+      "homepage": "https://allinmorse.yavadeus.dev",
+      "htmlUrl": "https://github.com/JulienMattiussi/allinmorse",
+      "stars": 0,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-18T20:25:31Z",
+      "createdAt": "2026-11-30T21:55:40Z",
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "HTML"
+      ],
+      "frameworks": [
+        "React"
+      ],
+      "release": {
+        "url": "https://github.com/JulienMattiussi/allinmorse/releases/tag/v0.1.0",
+        "tag": "v0.1.0"
+      },
+      "ai": true,
+      "favicon": "https://allinmorse.yavadeus.dev/favicon.png",
+      "npm": null,
+      "discord": false,
+      "thumbnail": "/thumbnails/allinmorse.webp",
+      "thumbnailSource": "og"
+    },
+    "mlogistic": {
+      "description": "La logistique Marmelab depuis le téléphone : présence au bureau, trajets vélo, récaps Discord.",
+      "subtitle": {
+        "fr": "La logistique Marmelab depuis le téléphone : présence au bureau, trajets vélo, récaps Discord.",
+        "en": "Marmelab logistics from the phone: office presence, bike trips, Discord recaps."
+      },
+      "homepage": "https://julienmattiussi.github.io/mlogistic/",
+      "htmlUrl": "https://github.com/JulienMattiussi/mlogistic",
+      "stars": 1,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-16T20:29:21Z",
+      "createdAt": "2026-11-30T21:23:39Z",
+      "languages": [
+        "TypeScript",
+        "Java",
+        "CSS"
+      ],
+      "frameworks": [
+        "React"
+      ],
+      "release": {
+        "url": "https://github.com/JulienMattiussi/mlogistic/releases/tag/v1.1.0",
+        "tag": "v1.1.0"
+      },
+      "ai": true,
+      "favicon": "https://julienmattiussi.github.io/mlogistic/favicon.svg",
+      "npm": null,
+      "discord": false,
+      "thumbnail": "/thumbnails/mlogistic.webp",
+      "thumbnailSource": "readme"
+    },
+    "pokelist": {
+      "description": "Mes cartes pokemon",
+      "subtitle": {
+        "fr": "Mes cartes pokemon",
+        "en": "My pokemon cards"
+      },
+      "homepage": "https://pokelist-topaz.vercel.app",
+      "htmlUrl": "https://github.com/JulienMattiussi/pokelist",
+      "stars": 0,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-16T14:59:38Z",
+      "createdAt": "2026-12-16T12:57:32Z",
+      "languages": [
+        "TypeScript",
+        "HTML",
+        "JavaScript"
+      ],
+      "frameworks": [
+        "React"
+      ],
+      "release": null,
+      "ai": true,
+      "favicon": "https://pokelist-topaz.vercel.app/favicon.svg",
+      "npm": null,
+      "discord": false,
+      "thumbnail": "/thumbnails/pokelist.webp",
+      "thumbnailSource": "og"
+    },
+    "veilleur": {
+      "description": "Un bot Discord de revue automatisée de veille informatique dans le domaine du développement web",
+      "subtitle": {
+        "fr": "Un bot Discord de revue automatisée de veille informatique dans le domaine du développement web",
+        "en": "A Discord bot for automated IT monitoring review in the field of web development"
+      },
+      "homepage": "https://veilleur-tau.vercel.app",
+      "htmlUrl": "https://github.com/JulienMattiussi/veilleur",
+      "stars": 0,
+      "defaultBranch": "main",
+      "pushedAt": "2026-11-25T12:24:28Z",
+      "createdAt": "2026-04-28T12:40:51Z",
+      "languages": [
+        "TypeScript",
+        "CSS",
+        "JavaScript"
+      ],
+      "frameworks": [
+        "Next.js"
+      ],
+      "release": null,
+      "ai": true,
+      "favicon": "https://veilleur-tau.vercel.app/logo.jpeg",
+      "npm": null,
+      "discord": true,
+      "thumbnail": "/thumbnails/veilleur.webp",
+      "thumbnailSource": "screenshot"
+    },
+    "marmelab-en-voyage": {
+      "description": "Portail des séminaires Marmelab",
+      "subtitle": {
+        "fr": "Portail des séminaires Marmelab",
+        "en": "Marmelab seminar portal"
+      },
+      "homepage": "https://marmelab-en-voyage.vercel.app",
+      "htmlUrl": "https://github.com/JulienMattiussi/marmelab-en-voyage",
+      "stars": 0,
+      "defaultBranch": "main",
+      "pushedAt": "2026-11-18T17:03:00Z",
+      "createdAt": "2026-04-04T10:26:01Z",
+      "languages": [
+        "Vue",
+        "TypeScript",
+        "CSS"
+      ],
+      "frameworks": [
+        "Nuxt"
+      ],
+      "release": null,
+      "ai": true,
+      "favicon": "https://marmelab-en-voyage.vercel.app/assets/logo-green.png",
+      "npm": null,
+      "discord": false,
+      "thumbnail": "/thumbnails/marmelab-en-voyage.webp",
+      "thumbnailSource": "og"
+    },
     "yavadeus": {
       "description": "Page perso qui rassemble tous mes projets",
       "subtitle": {
@@ -11,7 +157,7 @@
       "htmlUrl": "https://github.com/JulienMattiussi/yavadeus",
       "stars": 0,
       "defaultBranch": "main",
-      "pushedAt": "2026-11-13T09:34:09Z",
+      "pushedAt": "2026-11-13T09:44:20Z",
       "createdAt": "2026-06-11T20:04:18Z",
       "languages": [
         "TypeScript",
@@ -674,34 +820,6 @@
       "thumbnail": "/thumbnails/legoroscope.webp",
       "thumbnailSource": "readme"
     },
-    "marmelab-en-voyage": {
-      "description": "Portail des séminaires Marmelab",
-      "subtitle": {
-        "fr": "Portail des séminaires Marmelab",
-        "en": "Marmelab seminar portal"
-      },
-      "homepage": "https://marmelab-en-voyage.vercel.app",
-      "htmlUrl": "https://github.com/JulienMattiussi/marmelab-en-voyage",
-      "stars": 0,
-      "defaultBranch": "main",
-      "pushedAt": "2026-10-31T13:45:11Z",
-      "createdAt": "2026-04-04T10:26:01Z",
-      "languages": [
-        "Vue",
-        "TypeScript",
-        "CSS"
-      ],
-      "frameworks": [
-        "Nuxt"
-      ],
-      "release": null,
-      "ai": true,
-      "favicon": "https://marmelab-en-voyage.vercel.app/assets/logo-green.png",
-      "npm": null,
-      "discord": false,
-      "thumbnail": "/thumbnails/marmelab-en-voyage.webp",
-      "thumbnailSource": "og"
-    },
     "fridgetothefuture": {
       "description": "Explore in detail the greatest machine Doc Brown ever invented",
       "subtitle": {
@@ -1013,34 +1131,6 @@
       "discord": false,
       "thumbnail": "/thumbnails/universal-picross.webp",
       "thumbnailSource": "og"
-    },
-    "veilleur": {
-      "description": "Un bot Discord de revue automatisée de veille informatique dans le domaine du développement web",
-      "subtitle": {
-        "fr": "Un bot Discord de revue automatisée de veille informatique dans le domaine du développement web",
-        "en": "A Discord bot for automated IT monitoring review in the field of web development"
-      },
-      "homepage": "https://veilleur-tau.vercel.app",
-      "htmlUrl": "https://github.com/JulienMattiussi/veilleur",
-      "stars": 0,
-      "defaultBranch": "main",
-      "pushedAt": "2026-05-04T17:35:13Z",
-      "createdAt": "2026-04-28T12:40:51Z",
-      "languages": [
-        "TypeScript",
-        "CSS",
-        "JavaScript"
-      ],
-      "frameworks": [
-        "Next.js"
-      ],
-      "release": null,
-      "ai": true,
-      "favicon": "https://veilleur-tau.vercel.app/logo.jpeg",
-      "npm": null,
-      "discord": true,
-      "thumbnail": "/thumbnails/veilleur.webp",
-      "thumbnailSource": "screenshot"
     },
     "bingo-builder": {
       "description": "Website to generate and play custom bingo with friends",

@@ -118,6 +118,8 @@ export const projects: Record<string, ProjectOverride> = {
   rubiksolver: { category: 'outils' },
   fridgetothefuture: { category: 'delires' },
   marmurdoku: { category: 'marmelab' },
+  allinmorse: { category: 'outils' },
+  pokelist: { category: 'outils' },
   // CLI_INSERT_PROJECTS (do not remove) -- `make curate` appends entries here
 };
 
@@ -131,5 +133,6 @@ export const ignored: string[] = [
   'vitecrats',
   'juin-rmelab',
   'nounounimo',
+  'mlogistic',
   // CLI_INSERT_IGNORED (do not remove)
 ];
