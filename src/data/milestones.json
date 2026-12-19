@@ -452,11 +452,11 @@
   "universal-picross": {
     "state": {
       "published": true,
-      "wip": true
+      "wip": false
     },
     "addedAt": "2026-06-12T22:05:45.000Z",
     "publishedAt": "2026-06-12T22:05:45.000Z",
-    "unwipAt": null
+    "unwipAt": "2026-12-19T23:02:24.810Z"
   },
   "veilleur": {
     "state": {

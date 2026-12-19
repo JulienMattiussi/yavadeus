@@ -51,7 +51,7 @@ export const projects: Record<string, ProjectOverride> = {
   deduplicateur: { category: 'outils' },
   legoroscope: { category: 'outils' },
   ptitjeux: { category: 'jeux' },
-  'universal-picross': { category: 'jeux', wip: true },
+  'universal-picross': { category: 'jeux' },
   'marmelab-en-voyage': { category: 'marmelab' },
   veilleur: { category: 'outils' },
   'glaude.ai': { category: 'delires', openMinded: false },
