@@ -54,8 +54,10 @@
   --font-sans:
     'Inter', system-ui, -apple-system, 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
 
-  /* Sticky header offsets (recomputed at runtime in JS to match real heights) */
-  --topbar-h: 3rem;
+  /* Sticky header offsets (recomputed at runtime in JS to match real heights).
+     --topbar-min-h is the fixed design height; --topbar-h only starts from it. */
+  --topbar-min-h: 3rem;
+  --topbar-h: var(--topbar-min-h);
   --toolbar-h: 3.5rem;
 
   /* Layout */
