@@ -149,4 +149,7 @@ for (const button of viewButtons) {
 }
 
 apply();
-search?.focus({ preventScroll: true });
+// On touch screens, focusing the field would pop the on-screen keyboard on every visit.
+if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  search?.focus({ preventScroll: true });
+}
