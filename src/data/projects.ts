@@ -120,6 +120,7 @@ export const projects: Record<string, ProjectOverride> = {
   marmurdoku: { category: 'marmelab' },
   allinmorse: { category: 'outils' },
   pokelist: { category: 'outils' },
+  tupreferedineravecqui: { category: 'delires' },
   // CLI_INSERT_PROJECTS (do not remove) -- `make curate` appends entries here
 };
 

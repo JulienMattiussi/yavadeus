@@ -449,6 +449,15 @@
     "publishedAt": "2026-06-12T22:05:45.000Z",
     "unwipAt": null
   },
+  "tupreferedineravecqui": {
+    "state": {
+      "published": true,
+      "wip": false
+    },
+    "addedAt": "2026-12-26T16:14:28.552Z",
+    "publishedAt": "2026-12-26T16:14:28.552Z",
+    "unwipAt": null
+  },
   "universal-picross": {
     "state": {
       "published": true,
